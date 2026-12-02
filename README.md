@@ -12,5 +12,5 @@ Site statique publié par GitHub Pages : https://sarsystudio.github.io/
 - La politique de confidentialité vient de `docs/stores/confidentialite.md` du projet Soldy Runny : après une modification,
   lancer `python tools/make_privacy_page.py` dans le projet du jeu, puis envoyer ce site.
 - Charte : titres en Fredoka, textes en Nunito (polices hébergées dans `assets/fonts/`, licence SIL OFL), rouge du cube.
-- À compléter à l'immatriculation : nom, adresse et SIRET dans les mentions légales et la politique de confidentialité.
+- À compléter à l'immatriculation : le numéro SIRET dans les mentions légales et la politique de confidentialité.
 - `.nojekyll` : GitHub Pages sert les fichiers tels quels.
