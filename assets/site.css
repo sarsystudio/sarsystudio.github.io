@@ -132,11 +132,12 @@ details p { margin: 10px 0 0; color: var(--muted); }
 .note { background: var(--cream); border-radius: 14px; padding: 12px 16px; color: var(--muted); }
 
 /* Spacy Shooty : le bleu nuit de son icône (pages spacy-shooty/) */
-.spacy .game-hero { background: #1f1b4d; padding-top: 34px; }
-.spacy .game-hero .wrap { margin-top: 0; }
-.spacy .game-hero h1 { margin-top: 0; }
+.spacy .game-hero { background: #1f1b4d; }
 .spacy .game-hero .tag { color: #bcd2ff; }
 .spacy .doc h2 { color: #2f4fb3; }
+.btn.night { background: #3a55c4; box-shadow: 0 4px 0 #1f1b4d; }
+.btn.night:hover { background: #4966db; }
+.soon.night { color: #24357f; background: #e0e7ff; }
 
 /* pied de page */
 footer { border-top: 1px solid var(--line); padding: 26px 0 34px; color: var(--muted); font-size: 0.95rem; }
@@ -150,6 +151,10 @@ footer a { color: var(--muted); }
   .top .wrap { min-height: 64px; }
   .brand img { height: 38px; }
   .nav a { padding: 6px 9px; }
+  .brand { flex: none; }
+  .nav { justify-content: flex-end; }
+  /* la place manque sur un téléphone : le logo ramène déjà à l'accueil, et le contact est en bas de la page */
+  .nav a[href="./"][aria-current], .nav a[href="#contact"] { display: none; }
   .game-hero .wrap { flex-direction: column; align-items: flex-start; }
   .game-hero h1 { margin-top: 0; }
 }
