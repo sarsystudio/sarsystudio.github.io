@@ -18,4 +18,7 @@ Site statique publié par GitHub Pages : https://sarsystudio.github.io/
   `python tools/make_site_pages.py` dans le projet du jeu, puis envoyer ce site. Elles ne sont pas encore liées depuis
   l'accueil (le jeu n'est pas annoncé).
 - SIRET ajouté le 06/12/2026 aux mentions légales et à la politique de confidentialité de Soldy Runny.
+- `app-ads.txt` (27/12/2026) : déclare le compte AdMob de Sarsy Studio pour tous ses jeux ; il doit rester à la racine.
+- `googled69f60bf0037d0a7.html` (27/12/2026) : preuve de propriété du site pour Google Search Console et la Play Console ;
+  ne jamais le supprimer.
 - `.nojekyll` : GitHub Pages sert les fichiers tels quels.
